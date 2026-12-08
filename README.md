@@ -2,6 +2,8 @@
 
 # Build your bot with Fable
 
+> **This fork:** a push-to-talk version on the $30 Waveshare ESP32-S3-Touch-AMOLED-1.8 board. See [waveshare-amoled-1.8/](waveshare-amoled-1.8/README.md).
+
 A little desk robot that talks back, looks around, reacts to a head pat, and puts on a different hat when the music changes.
 
 This is the public build kit from Mark Kashef’s robot video. It includes the agent, the gateway changes, the firmware source, editable faces, and the lessons from getting them to work together. You can build the whole robot or borrow one part for your own project.
